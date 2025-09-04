@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gesture Control App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Gesture Control Web App</h1>
+    <p>Allow camera access to start gesture control.</p>
+    <video id="video" autoplay playsinline></video>
+    <canvas id="canvas"></canvas>
+    <div id="controls">
+        <button id="startBtn">Start Camera</button>
+        <button id="stopBtn">Stop Camera</button>
+    </div>
+    <div id="status">Status: Ready</div>
+    <video id="sampleVideo" controls style="display: none;">
+        <source src="sample.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+    <button id="showVideoBtn">Show Sample Video for Media Controls</button>
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@latest"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow-models/handpose@latest"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow-models/facemesh@latest"></script>
+    <script src="https://webgazer.cs.brown.edu/webgazer.js"></script>
+    <script src="javascript.js"></script>
+</body>
+</html>
